@@ -103,6 +103,9 @@ Always ready to learn, always looking for the next quest. 🚀
 
 A full e-commerce platform for blind boxes and pop-art collectibles, live at **[oopsy.info](https://oopsy.info)**.
 
+<a href="https://oopsy.info"><img src="https://img.shields.io/badge/🌐%20Live%20Demo-oopsy.info-1E90FF?style=flat-square&labelColor=0A2540" /></a>
+<a href="https://github.com/hoangtmse183217/oopsy-showcase"><img src="https://img.shields.io/badge/📖%20Showcase-screenshots%20%26%20architecture-1E90FF?style=flat-square&labelColor=0A2540" /></a>
+
 **Loot table (features)**
 - 🔐 Auth with email OTP, password reset and Google OAuth (JWT + refresh tokens)
 - 🛒 Cart, wishlist, restock alerts and a CMS-driven homepage
