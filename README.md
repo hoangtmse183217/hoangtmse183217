@@ -119,7 +119,7 @@ A full e-commerce platform for blind boxes and pop-art collectibles, live at **[
 <img src="https://img.shields.io/badge/Redis%20%2B%20BullMQ-0A2540?style=flat-square&logo=redis&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-1565C0?style=flat-square&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Nginx-0A2540?style=flat-square&logo=nginx&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS%20S3-1565C0?style=flat-square&logo=amazons3&logoColor=white" />
+<img src="https://img.shields.io/badge/Cloudinary-1565C0?style=flat-square&logo=cloudinary&logoColor=white" />
 <img src="https://img.shields.io/badge/Tailwind-0A2540?style=flat-square&logo=tailwindcss&logoColor=white" />
 
 </td>
