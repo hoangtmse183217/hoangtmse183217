@@ -148,6 +148,9 @@ A full e-commerce platform for blind boxes and pop-art collectibles, live at **[
   <a href="mailto:trinhminhhoang2004@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-trinhminhhoang2004-1E90FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A2540" />
   </a>
+  <a href="https://www.linkedin.com/in/trinhminhhoang">
+    <img src="https://img.shields.io/badge/LinkedIn-trinhminhhoang-1E90FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A2540" />
+  </a>
   <a href="https://www.facebook.com/hoang.trinh.680367">
     <img src="https://img.shields.io/badge/Facebook-Hoang%20Trinh-1E90FF?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0A2540" />
   </a>
