@@ -40,7 +40,7 @@ Always ready to learn, always looking for the next quest. 🚀
 |:-:|---|---|---|
 | ⚔️ | **Current Quest** | Concentrix Vietnam | Data Analyst |
 | 🛡️ | **Completed** | FPT Software HCMC | Software Engineer Intern |
-| 🎓 | **Completed** | FPT University HCMC | B.Sc. Software Engineering · 2022 – 2026 · GPA 3.0 |
+| 🎓 | **Completed** | FPT University HCMC | B.Sc. Software Engineering · 2022 – 2026 |
 
 ---
 
