@@ -8,7 +8,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-AVAILABLE%20FOR%20HIRE-1E90FF?style=for-the-badge&labelColor=0A2540" />
   <img src="https://img.shields.io/badge/LOCATION-HO%20CHI%20MINH%20CITY-FFFFFF?style=for-the-badge&labelColor=0A2540&color=1565C0" />
   <img src="https://img.shields.io/badge/ENGLISH-B2-FFFFFF?style=for-the-badge&labelColor=0A2540&color=1565C0" />
 </p>
